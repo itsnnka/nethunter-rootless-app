@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1215</color>
+    <color name="surface">#161B21</color>
+    <color name="surface_variant">#1E252D</color>
+    <color name="terminal_bg">#0B0F13</color>
+    <color name="border">#262E38</color>
+
+    <color name="primary">#8BA3C7</color>
+    <color name="primary_dim">#338BA3C7</color>
+    <color name="on_primary">#0F1215</color>
+
+    <color name="text_primary">#E6EDF3</color>
+    <color name="text_secondary">#8B949E</color>
+
+    <color name="text_terminal">#E6EDF3</color>
+
+    <color name="danger">#F87171</color>
+</resources>
