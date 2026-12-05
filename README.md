@@ -14,7 +14,7 @@ Made with ❤️ by [**@itsnnka**](https://github.com/itsnnka)
 > [!IMPORTANT]
 > This is an **independent rootless Android project** and is not affiliated with Offensive Security. Full credit and respect belong to the upstream open-source projects that make this possible:
 > - **Termux (`termux-app`)** — [`terminal-view`](https://github.com/termux/termux-app) & `terminal-emulator`
-> - **PRoot** — [proot-me/proot](https://github.com/proot/proot-me)
+> - **PRoot** — [proot-me/proot](https://github.com/proot-me/proot)
 > - **Kali Linux** — [Kali NetHunter](https://www.kali.org/) ARM64 minimal rootfs
 
 ---
